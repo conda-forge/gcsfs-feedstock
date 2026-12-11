@@ -1,6 +1,6 @@
 {% set name = "gcsfs" %}
-{% set version = "2026.10.1" %}
-{% set sha256 = "ebdd435946894c47b17a2e4ac2d5f2832e8cde520e227db65d9b901c01fd7d28" %}
+{% set version = "2026.12.0" %}
+{% set sha256 = "94ef8ca91c5e9da34eb5c2272e121c63c47ac908fcb53dadd3c6bf0ede867ac2" %}
 
 package:
   name: {{ name }}
