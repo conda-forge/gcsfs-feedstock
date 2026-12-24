@@ -191,5 +191,6 @@ Feedstock Maintainers
 
 * [@jcrist](https://github.com/jcrist/)
 * [@martindurant](https://github.com/martindurant/)
+* [@pb01ka](https://github.com/pb01ka/)
 * [@tomaugspurger](https://github.com/tomaugspurger/)
 
